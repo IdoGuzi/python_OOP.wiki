@@ -13,7 +13,7 @@ As the lecturer said, Python is good for short and insignificant snippets of cod
 * GraphAlgo
 
 
-## Comparison
+## Comparison 
 ![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/python.png)
 ![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/java.png)
 ![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/networkx.png)
