@@ -6,7 +6,7 @@ In our last exercise we use Python to learn OOP. As we mentioned, the main purpo
 Later in this document you will be able to see for yourself the running times for each of the programs.
 As the lecturer said, Python is good for short and insignificant snippets of code in terms of runtimes, however, it is a modular language and throughout the work we have seen this. We learned to use language relatively easily.
 
-##  Classes
+##  Classes 
 * NodeData
 * GeoLocation
 * DiGraph
@@ -17,3 +17,6 @@ As the lecturer said, Python is good for short and insignificant snippets of cod
 ![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/python.png)
 ![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/java.png)
 ![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/networkx.png)
+![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/shortestpathPYVsNX.png)
+![](https://github.com/IdoGuzi/python_OOP/blob/master/GraphsPic/shortestpathpyVsJa.png)
+
