@@ -37,4 +37,13 @@ main class represent our w&d graph, attributes:
 
 
 ## GraphAlgo
+attribute: graph (for algorithm purpose) 
+### main(!) functions/algorithms:
+* load_from_json()
+* save_to_json()
+* connected_component(id)
+* connected_components()
+* shortest_path(id1,id2)
+* dijkstra(src: int)
+* graph_plot()
 ### Not important classes such as tests. Read documentation in the file if needed
