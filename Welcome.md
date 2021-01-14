@@ -7,10 +7,10 @@ Later in this document you will be able to see for yourself the running times fo
 As the lecturer said, Python is good for short and insignificant snippets of code in terms of runtimes, however, it is a modular language and throughout the work we have seen this. We learned to use language relatively easily.
 
 ##  Classes 
-* [NodeData](https://github.com/IdoGuzi/python_OOP/wiki/Welcome)
-* [GeoLocation](https://github.com/IdoGuzi/python_OOP/wiki/Welcome)
-* [DiGraph](https://github.com/IdoGuzi/python_OOP/wiki/Welcome)
-* [GraphAlgo](https://github.com/IdoGuzi/python_OOP/wiki/Welcome)
+* [NodeData](https://github.com/IdoGuzi/python_OOP/wiki/Code-&-Classes)
+* [GeoLocation](https://github.com/IdoGuzi/python_OOP/wiki/Code-&-Classes)
+* [DiGraph](https://github.com/IdoGuzi/python_OOP/wiki/Code-&-Classes)
+* [GraphAlgo](https://github.com/IdoGuzi/python_OOP/wiki/Code-&-Classes)
 
 
 ## Comparison main algorithms
